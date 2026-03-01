@@ -1,13 +1,4 @@
 # CRM project
-
-Conversations are the bread and butter of Help Scout's systems. Our domain space revolves around companies helping their
-customers via email, chat and proactive knowledge base support. 
-
-In this project you'll be working on an incomplete API that imports multiple companies and their relevant data. Your task
-will be to enhance the current importing endpoint, apply filtering rules and add an endpoint to expose the newly-imported data.
-
- 
-
 ## What you're starting with
 
 This repo is a bare-bones Spring boot application with a single `POST` endpoint of `/company/import` and an H2 database.
